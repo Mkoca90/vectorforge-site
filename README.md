@@ -1,7 +1,7 @@
 # VectorForge sitesi
 
 VectorForge'un geliştirici sitesi. Sade HTML ve CSS: derleme adımı, eklenti, çerez veya takip kodu yok.
-Bu klasör, ücretsiz statik barındırma hizmetlerinin (GitHub Pages, Cloudflare Pages, Netlify) hepsinde olduğu gibi çalışır.
+Bu klasör, ücretsiz statik barındırma hizmetlerinin hepsinde olduğu gibi çalışır; şu an GitHub Pages'te yayında.
 
 ## Sayfalar
 
@@ -15,6 +15,19 @@ Bu klasör, ücretsiz statik barındırma hizmetlerinin (GitHub Pages, Cloudflar
 | `/404.html` | `404.html` | Bulunamayan sayfa |
 
 Görseller `assets/img/`, tek stil dosyası `assets/css/site.css`.
+
+## Yayın
+
+- Adres: **https://vectorforgegames.com** (www.vectorforgegames.com da buraya yönlenir).
+- Site, GitHub'daki `Mkoca90/vectorforge-site` deposunun `main` dalından **GitHub Pages** ile ücretsiz yayınlanır.
+  Bu klasörde bir değişikliği GitHub'a yüklemek (push) siteyi birkaç dakika içinde günceller.
+- `CNAME` dosyası sitenin domainini GitHub'a söyler; silme.
+- Domain **Porkbun**'da kayıtlı (yıllık yenileme, otomatik yenileme açık olmalı). DNS kayıtları:
+  - `A` kök → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+  - `AAAA` kök → 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
+  - `CNAME` www → mkoca90.github.io
+  - `TXT` _github-pages-challenge-Mkoca90 → GitHub'ın domain doğrulama kodu (silme)
+  - `MX` ve SPF kayıtları Porkbun'un e-posta yönlendirmesi içindir.
 
 ## Bilgisayarda önizleme
 
@@ -34,7 +47,7 @@ google.com, pub-1074852932903352, DIRECT, f08c47fec0942fa0
 
 - AppLovin MAX hesabı açılınca MAX'in verdiği satırları **bu satırın altına** ekle, mevcut satırı silme.
 - AdMob, dosyayı App Store sayfasındaki **Marketing URL** alanında yazan alan adının kökünde arar.
-  Yani site hangi adreste yayınlanırsa, App Store Connect'te Marketing URL olarak o adresi gir.
+  App Store Connect'te Marketing URL olarak `https://vectorforgegames.com` gir.
 
 ## Yeni oyun eklemek
 
