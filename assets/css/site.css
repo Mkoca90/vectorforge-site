@@ -187,7 +187,7 @@ tr:last-child td { border-bottom: 0; }
 .status.none { color: #2f6b2a; }
 
 .contact-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(22px, 4vw, 34px); margin: 24px 0 8px; }
-.contact-card .email { font-size: clamp(1.1rem, 3.5vw, 1.35rem); font-weight: 750; word-break: break-all; }
+.contact-card .email { font-size: clamp(1.1rem, 3.5vw, 1.35rem); font-weight: 750; overflow-wrap: anywhere; }
 
 details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 4px 18px; margin-bottom: 10px; }
 summary { cursor: pointer; font-weight: 700; padding: 12px 0; }
