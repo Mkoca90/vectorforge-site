@@ -39,14 +39,17 @@ Sonra tarayıcıda `http://localhost:8080` adresini aç.
 
 ## app-ads.txt
 
-Şu an tek satır var (AdMob yayıncı kimliği `pub-1074852932903352`):
+Reklam ağlarına "bu oyunun reklam alanını kim satabilir" listesini veren dosya (11 Aralık 2026'da güncellendi):
 
-```
-google.com, pub-1074852932903352, DIRECT, f08c47fec0942fa0
-```
-
-- AppLovin MAX hesabı açılınca MAX'in verdiği satırları **bu satırın altına** ekle, mevcut satırı silme.
-- AdMob, dosyayı App Store sayfasındaki **Marketing URL** alanında yazan alan adının kökünde arar.
+- En üstte `OWNERDOMAIN=vectorforgegames.com` satırı var.
+- **Google AdMob:** `google.com, pub-1074852932903352, DIRECT, …` satırı.
+- **Unity LevelPlay / ironSource Ads:** `ironsrc.com, 709909, DIRECT` (709909 = LevelPlay Publisher ID; panelde avatar › Account › API), altında ironSource'un yetkili satıcı listesi.
+  Liste kaynağı: docs.unity.com/en-us/grow/programmatic/ironsource-exchange/app-ads-txt
+- **Unity Ads:** `unity.com, 157821060, DIRECT, …` satırı ve yetkili satıcıları.
+  Kaynak: cloud.unity.com › Monetization › Organization settings › App-ads.txt bölümü.
+- Aynı satır iki listede de varsa bir kez yazıldı.
+- Ağlar bu listeleri ara sıra değiştirir. Birkaç ayda bir panellerdeki "eksik satıcılar" uyarısına bak ve yeni satırları ilgili bölüme ekle. Mevcut satırları silme.
+- Ağlar dosyayı, App Store sayfasındaki **Marketing URL** alanında yazan alan adının kökünde arar.
   App Store Connect'te Marketing URL olarak `https://vectorforgegames.com` gir.
 
 ## Yeni oyun eklemek
