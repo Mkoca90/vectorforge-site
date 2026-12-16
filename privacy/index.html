@@ -31,7 +31,7 @@
   <main id="main" class="page">
     <article class="narrow">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: December 12, 2026</p>
+      <p class="updated">Last updated: December 16, 2026</p>
 
       <p>This policy explains what information VectorForge's games and this website use, why, and the choices you have. It covers <strong>Granny's Bag</strong> and any other VectorForge game that links to this page.</p>
       <p>VectorForge is the studio name of <strong>Mehmet Koca</strong>, an independent developer ("we", "us"). Questions about privacy go to <a href="mailto:hello@vectorforgegames.com">hello@vectorforgegames.com</a>.</p>
@@ -43,6 +43,7 @@
           <li>Granny's Bag keeps your progress and settings on your device.</li>
           <li>Granny's Bag is free to play and shows ads. They come through Unity LevelPlay, which works with ironSource Ads, Unity Ads and Google AdMob. These services receive information from your device to show ads, as described below.</li>
           <li>The game sends us anonymous gameplay statistics, such as which levels are started and finished, so we can make it better. They're tied to a random number made on your device, not to your name, email or advertising identifier, and you can turn them off in the game under Settings › Statistics.</li>
+          <li>To see which of our own ads bring players to the game, Granny's Bag uses Tenjin, an ad measurement service. It's off if you turn the statistics off, and it uses your advertising identifier only if you allow tracking.</li>
           <li>In the European Economic Area, the United Kingdom and Switzerland, the game asks for your consent before ads use your personal information, and you can change your answer in the game at any time.</li>
           <li>Optional in-app purchases go through Apple.</li>
           <li>This website uses no cookies, analytics or trackers.</li>
@@ -62,6 +63,7 @@
             <tr><td>Consent for ads (EEA, UK, Switzerland)</td><td>Asked before ads, through Google's consent form; change it any time in the game under Settings › Privacy</td></tr>
             <tr><td>Tracking permission (Apple's prompt)</td><td>Asked once; ads use your advertising identifier only if you allow it</td></tr>
             <tr><td>In-app purchases</td><td>Optional, through Apple's App Store</td></tr>
+            <tr><td>Measuring our own ads</td><td>Tenjin; off when the statistics are off, and uses your advertising identifier only if you allow tracking</td></tr>
             <tr><td>Analytics</td><td>Our own, stored with Supabase on servers in Frankfurt, Germany; can be turned off under Settings › Statistics</td></tr>
             <tr><td>Information sent to us</td><td>Gameplay statistics with a random ID (see below)</td></tr>
           </tbody>
@@ -85,7 +87,7 @@
         <li>purchases: the item and its price (never your payment details).</li>
       </ul>
       <p>The random number isn't your advertising identifier (IDFA) or Apple's vendor identifier, and it isn't linked to your Apple account. Deleting the game deletes it; a reinstall starts with a new one. The game's Settings show your player number and let you switch the statistics off.</p>
-      <p>The ad services in the next section receive information directly from your device so they can show ads; what they receive is described there.</p>
+      <p>The ad and ad-measurement services in the next section receive information directly from your device; what they receive is described there.</p>
       <h3>When you email us</h3>
       <p>If you write to us, we receive your email address and whatever you put in your message. We use it only to reply and to fix the problem you tell us about, and we delete it when it's no longer needed or when you ask us to.</p>
 
@@ -114,6 +116,11 @@
               <td>Similar device, app and ad information, IP address, the advertising identifier only if you allow tracking, and your consent choices.</td>
             </tr>
             <tr>
+              <td><strong>Tenjin</strong><br>Tenjin, Inc.</td>
+              <td>Ad measurement (attribution): works out whether a player came to the game from one of our own ads, for example on Facebook or Instagram, and adds up installs, purchases and ad revenue for each of our ad campaigns.</td>
+              <td>Device and app information, IP address, the device's vendor identifier (IDFV), the advertising identifier (IDFA) only if you allow tracking, the random player number, your consent choices, each purchase (the item, its price and Apple's receipt, which Tenjin uses to check the purchase is real) and the ad network's revenue estimate for each ad shown.</td>
+            </tr>
+            <tr>
               <td><strong>Supabase</strong><br>Supabase, Inc.</td>
               <td>Stores the game's statistics and its settings for us. Servers in Frankfurt, Germany.</td>
               <td>The random player number, country, device type, game version and the gameplay statistics above. Like any hosting service, it may keep short-lived technical logs that include IP addresses.</td>
@@ -129,11 +136,15 @@
       <p>The ad services act under their own privacy policies: ironSource at <a href="https://developers.ironsrc.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/" rel="noopener">developers.ironsrc.com/ironsource-mobile/air/ironsource-mobile-privacy-policy</a>, and Unity at <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a>.</p>
       <p>Google's privacy policy is at <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>, and Google explains how it uses information from apps that show its ads at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
 
+      <h3>Measuring our own ads</h3>
+      <p>We advertise Granny's Bag on other apps and websites, such as Facebook and Instagram. To know which of those ads actually bring players, and whether they pay for themselves, the game uses Tenjin. When the game starts (after Google's consent form and Apple's tracking prompt), it tells Tenjin that it was opened, and later tells Tenjin about purchases and the revenue from ads shown in the game. Tenjin matches this with the ad networks we advertise on and tells us, for each of our campaigns, how many players it brought and what they spent, in totals. It may tell the ad network whose ad brought you (for example Meta) that its ad led to an install or a purchase, so that network can measure and improve our campaign.</p>
+      <p>Tenjin uses your advertising identifier only if you tap "Allow" in Apple's tracking prompt; otherwise it doesn't use that identifier, and our campaigns are measured mainly through Apple's privacy-preserving SKAdNetwork reports. In the European Economic Area, the United Kingdom and Switzerland, your choice in Google's consent form is passed to Tenjin. If you switch the statistics off under <em>Settings › Statistics</em>, the game stops sending anything to Tenjin. Tenjin acts under its own privacy policy at <a href="https://tenjin.com/privacy/" rel="noopener">tenjin.com/privacy</a>.</p>
+
       <h3>In-app purchases</h3>
-      <p>Purchases are made through your Apple account and processed by Apple. We never see or receive your payment card or billing details. Apple tells the game which item was bought so it can be delivered, and we may keep a record of purchases (such as the item and the date, without your identity) to fix problems with them. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Apple's privacy policy is at <a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a>.</p>
+      <p>Purchases are made through your Apple account and processed by Apple. We never see or receive your payment card or billing details. Apple tells the game which item was bought so it can be delivered, and we may keep a record of purchases (such as the item and the date, without your identity) to fix problems with them. To measure our own ads, the game also tells Tenjin about each purchase, as described above. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Apple's privacy policy is at <a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a>.</p>
 
       <h3>Analytics</h3>
-      <p>We run our own analytics. Only we can see the statistics; we use them to understand how the game is played and to tune it, for example to change how often ads appear or how hard a level is without a new update. We don't use them to show you ads, we don't share or sell them, and they aren't combined with information from other apps or websites. Supabase stores them for us as a service provider; its privacy policy is at <a href="https://supabase.com/privacy" rel="noopener">supabase.com/privacy</a>.</p>
+      <p>We run our own analytics. Only we can see the statistics; we use them to understand how the game is played and to tune it, for example to change how often ads appear or how hard a level is without a new update. We don't use them to show you ads, we don't share or sell them, and they aren't combined with information from other apps or websites. (Measuring our own ads with Tenjin, described above, is separate from these statistics.) Supabase stores them for us as a service provider; its privacy policy is at <a href="https://supabase.com/privacy" rel="noopener">supabase.com/privacy</a>.</p>
 
       <h2>Children</h2>
       <p>Granny's Bag is meant for players aged 13 and over, and it is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has sent us personal information, email us and we'll delete it.</p>
@@ -143,13 +154,13 @@
         <li><strong>On your device:</strong> until you delete the game.</li>
         <li><strong>Emails:</strong> only as long as we need them to help you.</li>
         <li><strong>Gameplay statistics:</strong> up to 25 months, then deleted.</li>
-        <li><strong>Ad services:</strong> for the periods set out in each provider's privacy policy, linked above.</li>
+        <li><strong>Ad and ad-measurement services:</strong> for the periods set out in each provider's privacy policy, linked above.</li>
       </ul>
 
       <h2>Your rights and choices</h2>
       <p>Depending on where you live, you may have the right to ask what personal information we hold about you, to have it corrected or deleted, or to object to how it's used. Email <a href="mailto:hello@vectorforgegames.com">hello@vectorforgegames.com</a> and we'll help, as quickly as we can and within the time the law requires. You can also contact your local data protection authority.</p>
-      <p><strong>US state privacy rights.</strong> Some US states, such as California, treat showing personalized ads with device identifiers as "sharing" or "selling" personal information. We don't sell your information for money. You can opt out of personalized ads at any time by not allowing tracking in Apple's prompt or in <em>Settings › Privacy &amp; Security › Tracking</em>, and you can email us to make any other request.</p>
-      <p>To stop the statistics, switch them off in the game under <em>Settings › Statistics</em>. To have the statistics already sent deleted, email us your player number from the same screen.</p>
+      <p><strong>US state privacy rights.</strong> Some US states, such as California, treat showing personalized ads, or measuring ads, with device identifiers as "sharing" or "selling" personal information. We don't sell your information for money. You can opt out of personalized ads at any time by not allowing tracking in Apple's prompt or in <em>Settings › Privacy &amp; Security › Tracking</em>, and you can email us to make any other request.</p>
+      <p>To stop the statistics, and the information sent to Tenjin to measure our ads, switch them off in the game under <em>Settings › Statistics</em>. To have the statistics already sent deleted, email us your player number from the same screen.</p>
       <p>You can stop all collection by the game at any time by deleting it from your device.</p>
 
       <h2>Security and international transfers</h2>
